@@ -1,0 +1,7 @@
+html,body.embed{margin:0;background:#fff;overflow:hidden}
+body.embed .embed-box{padding:10px}
+body.embed:not([data-t=tryon]) .ph,body.embed .ls-tabs,body.embed .ls-actions,body.embed .ls-price,body.embed [data-act=vsAdd2],body.embed .ls-add{display:none!important}
+body[data-t=thick] .ls-cards,body[data-t=thick] .ls-design,body[data-t=thick] .ls-viz{display:none!important}
+body[data-t=design] .ls-top,body[data-t=design] .ls-cards,body[data-t=design] .ls-3d,body[data-t=design] .ls-viz{display:none!important}
+body[data-t=tryon] .ph h1,body[data-t=tryon] .ph p{display:none}body[data-t=tryon] .ph{margin-bottom:10px}
+body[data-t=tryon] [data-act=fxChoose],body[data-t=tryon] [data-act=fxAddPhoto],body[data-t=tryon] [data-act=fxImport],body[data-t=tryon] [data-act=fxPrint]{display:none!important}
